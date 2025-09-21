@@ -6,10 +6,10 @@ import heroImage from "../assets/image1.jpg";
 
 const Home = ({ theme }) => {
   const handleDownloadResume = () => {
-    const resumeUrl = '/Sumit_Resume.pdf';
+    const resumeUrl = '/Resume.pdf';
     const link = document.createElement('a');
     link.href = resumeUrl;
-    link.download = "Sumit's_Resume.pdf";
+    link.download = "Sumit_Resume.pdf";
     link.click();
   };
 

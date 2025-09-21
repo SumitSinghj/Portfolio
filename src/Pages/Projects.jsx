@@ -4,9 +4,27 @@ import ProjectCard from "../components/ProjectCard";
 import movieImg from "../assets/movie_recommendation.jpeg";
 import sentimentImg from "../assets/sentiment_analysis.png";
 import portfolioImg from "../assets/portfolio.jpeg";
+import chatbot from "../assets/chatbot.jpeg";
+import realestate from "../assets/realestate.jpeg";
 
 const Projects = ({ theme }) => {
   const projects = [
+    {
+      title: "AI Doctro Chatbot",
+      description: "This project is a chatbot using the NLP technologies, Cosine Similarity and Streamlit that descirbe the disease and medicine and doctors recommendation(if needed) based on user symptoms. User tell the symptoms through the chat to the bot and it tells about the disease it could be, what medicine should be taken and if the condition is serious, it also suggest the docotr user need to visit.",
+      tags: ["Python", "NLTK","NLP","Cosine Similarity", "Streamlit", "Pandas"],
+      demoLink: "#",
+      codeLink: "#",
+      image: chatbot
+    },
+    {
+      title: "Amazon Review Sentiment Analysis",
+      description: "ML model using RandomForestClassifier and Streamlit that help to analyze the sentiment of a review over the amazon platfomr accroring to the users review over a product and genres with 85% accuracy.",
+      tags: ["Python", "Scikit-learn", "Streamlit", "Pandas"],
+      demoLink: "#",
+      codeLink: "#",
+      image: sentimentImg
+    },
     {
       title: "Movie Recommendation System",
       description: "ML model using KNN algorithm and Streamlit that recommends movies based on user preferences and genres with 85% accuracy.",
@@ -16,21 +34,21 @@ const Projects = ({ theme }) => {
       image: movieImg
     },
     {
-      title: "Sentiment Analysis System",
-      description: "NLP model that analyzes sentiment of social media posts with 92% accuracy, deployed as a web application.",
-      tags: ["Python", "NLTK", "TensorFlow", "Flask"],
-      demoLink: "#",
-      codeLink: "#",
-      image: sentimentImg
-    },
-    {
       title: "Portfolio",
       description: "Interactive platform that helps users create professional portfolios with customizable templates and AI suggestions.",
       tags: ["React","Tailwind CSS"],
       demoLink: "#",
       codeLink: "#",
       image: portfolioImg
-    }
+    },
+    {
+      title: "Prime Properties - Real Estate web application",
+      description: "A web application soltion for a real estate company, provide user a attractive user interface. In this web application user can see the detail of the properties in the form of pdf by downloading it, send any query to the admin through email, can login and access more information about the proerties and company.",
+      tags: ["React", "TailwindCSS", "Nodemailer", "pdflib","MySQL"],
+      demoLink: "#",
+      codeLink: "#",
+      image: realestate
+    },
   ];
 
   return (

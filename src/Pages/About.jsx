@@ -81,7 +81,7 @@ const About = ({ theme }) => {
               <img
                 src={aboutImage}
                 alt="Sumit Singh"
-                className="relative w-64 h-64 md:w-80 md:h-80 rounded-2xl object-cover border-4 border-white shadow-lg"
+                className="relative w-70 h-64 md:w-70 md:h-80 rounded-2xl object-cover border-4 border-white shadow-lg"
               />
             </div>
           </motion.div>
